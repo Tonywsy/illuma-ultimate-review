@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=1080">
+<title>港版惠氏·启赋未来Pro（ILLUMA ULTIMATE）1–4 段 营养双尺子核对 · 证据页｜葵爸</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html,body { background:#0d1117; }
+  body { font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC",sans-serif; color:#e8edf2; display:flex; flex-direction:column; align-items:center; gap:24px; padding:24px 0; }
+
+  /* ===== 竖屏 1080×1920 画布，安全区内收 ===== */
+  .screen { width:1080px; height:1920px; position:relative; overflow:hidden; background:#12161d; border-radius:8px; box-shadow:0 8px 40px rgba(0,0,0,.55); }
+  /* 核心信息带 x=120..860 / y=300..1450 */
+  .inner { position:absolute; left:120px; top:300px; width:740px; height:1150px; overflow:hidden; display:flex; flex-direction:column; }
+
+  /* 四色制：深底 / 主青 / 橙警示 / 绿核实 */
+  .accent { width:72px; height:8px; border-radius:4px; background:#1fae9c; margin-bottom:16px; flex:0 0 auto; }
+  .kicker { font-size:22px; letter-spacing:2px; color:#1fae9c; font-weight:700; margin-bottom:10px; flex:0 0 auto; }
+  h1 { font-size:54px; font-weight:900; line-height:1.26; letter-spacing:1px; }
+  h2 { font-size:38px; font-weight:900; line-height:1.3; margin-bottom:8px; }
+  .verdict { font-size:54px; font-weight:900; color:#ffd166; line-height:1.28; margin:18px 0 6px; }
+  p, li, td, th { font-size:25px; line-height:1.5; }
+  .dim { color:#9aa7b4; }
+  .small, .foot { font-size:21px; line-height:1.48; color:#8b98a5; }
+  .foot { margin-top:auto; padding-top:12px; }
+
+  .card { background:#1a212b; border-radius:16px; padding:14px 18px; margin:8px 0; border-left:8px solid #1fae9c; }
+  .card.warn { border-left-color:#e8a33d; }
+  .card.bad  { border-left-color:#e5534b; }
+  .card.ok   { border-left-color:#3fb950; }
+  .card h3 { font-size:27px; font-weight:800; margin-bottom:2px; }
+  .card p { font-size:24px; line-height:1.5; }
+
+  .row { display:flex; gap:12px; align-items:baseline; padding:5px 0; border-bottom:1px dashed #2a3441; }
+  .row:last-child { border-bottom:none; }
+  .row .k { flex:0 0 132px; color:#8b98a5; font-size:22px; }
+  .row .v { font-size:24px; font-weight:600; line-height:1.46; }
+
+  .pill { display:inline-block; border-radius:999px; padding:6px 18px; font-size:23px; font-weight:700; margin:5px 8px 5px 0; border:2px solid transparent; }
+  .pill.g { background:rgba(63,185,80,.14); color:#3fb950; border-color:rgba(63,185,80,.4); }
+  .pill.o { background:rgba(232,163,61,.14); color:#e8a33d; border-color:rgba(232,163,61,.4); }
+  .pill.r { background:rgba(229,83,75,.14); color:#e5534b; border-color:rgba(229,83,75,.4); }
+  .pill.b { background:rgba(31,174,156,.14); color:#7ce0d2; border-color:rgba(31,174,156,.45); }
+
+  table { width:100%; border-collapse:collapse; margin-top:8px; }
+  th, td { border:1px solid #2a3441; padding:6px 8px; font-size:23px; text-align:left; vertical-align:middle; line-height:1.36; }
+  th { background:#1a212b; color:#1fae9c; font-size:22px; font-weight:800; }
+  td.c, th.c { text-align:center; }
+td.nw, th.nw { white-space:nowrap; }
+.posbar { height:20px; }
+  td.num { text-align:center; font-variant-numeric:tabular-nums; font-weight:700; }
+  tr.hl td { background:rgba(255,209,102,.08); }
+  td.bad { color:#ff8f86; font-weight:700; }
+  td.good { color:#6fd47a; font-weight:700; }
+  td.warnc { color:#ffc46b; font-weight:700; }
+
+  .posbar { position:relative; height:22px; background:#222b36; border-radius:11px; overflow:hidden; min-width:150px; }
+  .posbar i { display:block; height:100%; background:linear-gradient(90deg,#1fae9c,#7ce0d2); border-radius:11px; }
+  .posbar.low i { background:linear-gradient(90deg,#e5534b,#ff8f86); }
+
+  a.src { display:inline-block; font-size:19px; color:#4cc9f0; text-decoration:none; font-weight:700; border:1px solid rgba(76,201,240,.35); border-radius:6px; padding:0 6px; margin-left:4px; vertical-align:2px; }
+  a.src:hover { background:rgba(76,201,240,.16); }
+  ol.sources { margin-top:4px; }
+  ol.sources li { font-size:19px; line-height:1.42; margin:7px 0; color:#aeb9c4; word-break:break-all; }
+  ol.sources li b { color:#e8edf2; }
+  ol.sources li a { color:#4cc9f0; text-decoration:none; }
+
+  .takeaway { margin-top:10px; padding:12px 16px; border-radius:13px; background:rgba(31,174,156,.12); border:1px solid rgba(31,174,156,.35); font-size:25px; font-weight:800; color:#7ce0d2; line-height:1.48; }
+  .takeaway.warn { background:rgba(232,163,61,.12); border-color:rgba(232,163,61,.4); color:#ffc46b; }
+  .takeaway.bad { background:rgba(229,83,75,.12); border-color:rgba(229,83,75,.4); color:#ff9c94; }
+
+  .big { font-size:62px; font-weight:900; color:#ffd166; line-height:1.15; }
+  .stat3 { display:flex; gap:12px; margin-top:14px; }
+  .stat3 > div { flex:1; background:#1a212b; border-radius:16px; padding:16px 18px; border-top:6px solid #1fae9c; }
+  .stat3 .n { font-size:34px; font-weight:900; color:#ffd166; line-height:1.2; }
+  .stat3 .t { font-size:19px; color:#9aa7b4; margin-top:2px; }
+  .two { display:flex; gap:12px; }
+  .two > div { flex:1; }
+</style>
+</head>
+<body>
+
+<!-- ================= S1 封面 ================= -->
+<section class="screen" id="p1">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">葵爸的奶粉拆解 · 单品深拆 · 2026-12-22</div>
+    <h1>港版惠氏<br>启赋未来Pro</h1>
+    <p class="dim" style="font-size:26px;margin-top:8px;">ILLUMA ULTIMATE（启赋金罐）· 1–4 段 · 800g · 瑞士</p>
+    <div class="verdict">钱花在配料表<br>上半页，<br>省在 3 段以后。</div>
+    <div>
+      <span class="pill b">10HMO 逐项标克数</span>
+      <span class="pill b">A2 奶源</span>
+      <span class="pill o">3 段 DHA −43%</span>
+      <span class="pill r">4 段换勺不升级</span>
+    </div>
+    <div class="stat3">
+      <div><div class="n">4 段</div><div class="t">全部拆开 / 每100mL + 每100kJ</div></div>
+      <div><div class="n">15 项</div><div class="t">DRIs 2023 覆盖率 × 罐身喂哺表</div></div>
+      <div><div class="n">21 条</div><div class="t">来源逐条可点</div></div>
+    </div>
+    <div class="card" style="margin-top:16px;">
+      <div class="row"><div class="k">1 段 10HMO</div><div class="v">351 mg/100mL，10 项逐项标克数<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">1 段 蛋白</div><div class="v">0.457 g/100kJ，国标区间里只占 9%<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">3 段 DHA</div><div class="v">3.41 mg/100kJ（2 段 5.98，−43%）<a class="src" href="#s1">S1</a><a class="src" href="#s14">S14</a></div></div>
+      <div class="row"><div class="k">4 段喂法</div><div class="v">170mL×2 = 340mL，比 3 段 450mL 少 24%<a class="src" href="#s1">S1</a></div></div>
+    </div>
+    <p class="foot">核验日 2026-12-23（3 段上段补拍核对；价格采集 2026-12-22）。港版执行香港《修订规例》参照 CODEX，GB 10765/66/67 在本页只作参照系，不作合规判定。<br>数字为标签/官网标示值，非实验室检测；本页不构成医疗或喂养建议。</p>
+  </div>
+</section>
+
+<!-- ================= S2 身份 ================= -->
+<section class="screen" id="p2">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">01 · 先认身份</div>
+    <h2>它不叫「国行启赋」：<br>三个名字，一条配方线</h2>
+    <div class="card">
+      <div class="row"><div class="k">香港罐名</div><div class="v">ILLUMA ULTIMATE（罐身；启赋金罐）<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">跨境商品名</div><div class="v">启赋未来Pro（启赋金罐）800g<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">国行线</div><div class="v">启赋蕴初（2HMO，国行 2HMO 上罐；不是同一配方）<a class="src" href="#s16">S16</a></div></div>
+      <div class="row"><div class="k">产地</div><div class="v">瑞士原装进口（罐身 imported from Switzerland）<a class="src" href="#s1">S1</a><a class="src" href="#s2">S2</a></div></div>
+      <div class="row"><div class="k">渠道</div><div class="v">京东全球购（跨境）· 无中国配方注册号（不适用 GB 10765-2021）<a class="src" href="#s1">S1</a><a class="src" href="#s7">S7</a></div></div>
+      <div class="row"><div class="k">执行体系</div><div class="v">香港《修订规例》参照 CODEX STAN 72-1981（1段）/ 156-1987（2–3段）<a class="src" href="#s7">S7</a></div></div>
+    </div>
+    <div class="card warn">
+      <h3>同名不同线（同店并排卖）</h3>
+      <p>「港版启赋未来」= ILLUMA LUXA：10HMO，<b>无 A2</b>；<br>「启赋未来Pro」= ILLUMA ULTIMATE：10HMO + <b>A2 奶源</b> + 骨桥蛋白 + 双益生菌。<br>罐身英文不同：<b>LUXA</b> 与 <b>ULTIMATE</b>。</p>
+    </div>
+    <div class="card ok">
+      <h3>渠道背景（单独记一笔）</h3>
+      <p>2026-01 香港食安中心通报雀巢香港对部分批次婴幼儿配方奶粉作预防性回收（附件名单：惠氏 15 个批次，涉 ILLUMA LUXA / ATWO / 有機 / 低敏、S-26 ULTIMA；名单中未见 ILLUMA ULTIMATE）。涉事批次已停售下架回收；本页所有数据均为在售版本标签值。<a class="src" href="#s15">S15</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S3 方法 ================= -->
+<section class="screen" id="p3">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">02 · 两把尺子 + 罐身奶量</div>
+    <h2>国标量「合不合规」，<br>DRIs 量「每天够不够」</h2>
+    <div class="card">
+      <div class="row"><div class="k">尺子 A · 国标</div><div class="v">每 100 kJ 卡区间，看配方密度。港版只作参照，<b>不判不合格</b>。<a class="src" href="#s8">S8</a><a class="src" href="#s9">S9</a><a class="src" href="#s10">S10</a></div></div>
+      <div class="row"><div class="k">尺子 B · DRIs</div><div class="v">每日总量 ÷ 推荐摄入量 = <b>每100mL × 罐身喂哺表奶量</b> ÷ DRIs 2023。<a class="src" href="#s11">S11</a><a class="src" href="#s12">S12</a><a class="src" href="#s13">S13</a></div></div>
+    </div>
+    <table>
+      <tr><th>段</th><th>罐身喂哺（每 24h）</th><th class="c">每日奶液</th><th class="c">粉/100mL</th><th class="c">一勺</th></tr>
+      <tr><td class="nw">1 段</td><td>60mL×9 ｜ 120×6 ｜ 180×5</td><td class="num nw">594 / 792 / 990 mL</td><td class="num nw">13.33 g</td><td class="num nw">4.4 g</td></tr>
+      <tr><td class="nw">2 段</td><td>约167mL × 4–6 次</td><td class="num nw">668 – 1002 mL</td><td class="num nw">13.17 g</td><td class="num nw">4.4 g</td></tr>
+      <tr><td class="nw">3 段</td><td>约150mL × 3 次</td><td class="num nw">450 mL</td><td class="num nw">14.59 g</td><td class="num nw">4.4 g</td></tr>
+      <tr><td class="nw">4 段</td><td>约170mL × 2 次</td><td class="num nw">340 mL</td><td class="num nw">15.0 g</td><td class="num nw">5.1 g</td></tr>
+    </table>
+    <p class="small" style="margin-top:6px;">奶液量≠加水量：1段 1勺4.4g+30mL水→约33mL（故 60/120/180mL 水冲成约 66/132/198mL；66×9=594、132×6=792、198×5=990）；2段 5勺+150mL→约167mL；3段 5勺+130mL→约150mL；4段 5勺+150mL→约170mL。<a class="src" href="#s1">S1</a></p>
+    <div class="card ok" style="margin-top:8px;">
+      <h3>表自洽校验（作者复算）</h3>
+      <p>宏量复算能量 vs 标签：1段 67.2/68（差1.2%）；2段 62.9/64（1.7%）；3段 67.6/68（0.6%）；4段 70.1/70（0.1%）。<br>10HMO 分项和 + 其他低聚糖 = 总低聚糖 0.72 g/100mL：1段 0.3515+0.37；2段 0.2841+0.44；3段 0.2848+0.44；4段 0.3058+0.42，四段全闭合。<a class="src" href="#s1">S1</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S4 能量 ================= -->
+<section class="screen" id="p4">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">03 · 能量与供能比</div>
+    <h2>每 100g 和每 100mL，<br>排位是反的</h2>
+    <table>
+      <tr><th>项目</th><th class="c">1 段</th><th class="c">2 段</th><th class="c">3 段</th><th class="c">4 段</th></tr>
+      <tr><td>每 100g 粉（kcal）</td><td class="num">510</td><td class="num">485</td><td class="num">466</td><td class="num">466</td></tr>
+      <tr><td>粉液比（g/100mL）</td><td class="num">13.33</td><td class="num">13.17</td><td class="num">14.59</td><td class="num">15.0</td></tr>
+      <tr class="hl"><td>每 100mL 奶液（kcal）</td><td class="num">68</td><td class="num" style="color:#ff8f86">64</td><td class="num">68</td><td class="num">70</td></tr>
+      <tr><td>国标能量区间位置</td><td class="num">77%</td><td class="num" style="color:#ff8f86">28%</td><td class="num">41%</td><td class="num">—</td></tr>
+      <tr><td>供能比 · 蛋白 %E</td><td class="num">7.6</td><td class="num">10.0</td><td class="num">10.6</td><td class="num">10.9</td></tr>
+      <tr><td>供能比 · 脂肪 %E</td><td class="num">47.6</td><td class="num">46.4</td><td class="num">42.4</td><td class="num">42.4</td></tr>
+      <tr><td>供能比 · 碳水 %E</td><td class="num">43.5</td><td class="num">41.9</td><td class="num">46.5</td><td class="num">46.9</td></tr>
+    </table>
+    <p class="small" style="margin-top:4px;">“相对下限”=（实测−下限）÷下限。国标能量区间：1段 250–295、2段 250–314、3段 250–334 kJ/100mL；位置% =（实测−下限）÷（上限−下限）。4段为学兒成長配方，不在 GB 10765/66/67 范围。<a class="src" href="#s8">S8</a><a class="src" href="#s9">S9</a><a class="src" href="#s10">S10</a></p>
+    <div class="takeaway warn">2 段每 100g 485 kcal 排第二高，冲出来 64 kcal/100mL 是四段最低——粉里能量高 ≠ 奶里能量高。算每天摄入、做生长评估，只认每 100mL。<a class="src" href="#s1">S1</a></div>
+    <div class="card ok">
+      <h3>1 段的脂肪供能 47.6%E</h3>
+      <p>0–6 月龄脂肪参考 48%E，几乎贴着走；蛋白 0.457 g/100kJ 在国标区间只占 9%（0.43–0.72），乳清:酪蛋白 70:30 —— 低蛋白、高乳清、高脂肪，是小月龄的常见路线选择。<a class="src" href="#s1">S1</a><a class="src" href="#s6">S6</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S5 配料表 ================= -->
+<section class="screen" id="p5">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">04 · 配料表上半页</div>
+    <h2>钱花在哪：乳糖打头、<br>10 种 HMO 逐个标量</h2>
+    <div class="card">
+      <div class="row"><div class="k">碳水 / 油</div><div class="v">乳糖第一位；油 = 高2-棕榈油 + 葵花籽油 + 菜籽油；无蔗糖、无香精、无麦芽糊精<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">奶基</div><div class="v">脱脂乳粉（A2 β-酪蛋白）+ α-乳清蛋白乳脂球膜富集乳清蛋白；乳清:酪 70:30 / 53:47 / 51:49 / 51:49<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">sn-2 棕榈酸</div><div class="v">0.44 / 0.41 / 0.36 / 0.38 g/100mL（1段 3.3、3段 2.5、4段 2.5 g/100g）<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">10HMO 合计</div><div class="v">351 / 284 / 285 / 306 mg/100mL；2'-FL 1段 0.10 g/100mL 最高<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">HMO 来源</div><div class="v">配料列名 7 种：2'-FL、3-FL、DFL、LNnT、LNT、3'-SL、6'-SL；3'-GL / 4'-GL / 6'-GL 来自 MOS（品牌脚注：MOS 是 GLs 的来源）<a class="src" href="#s5">S5</a></div></div>
+      <div class="row"><div class="k">低聚糖拆账</div><div class="v">「7.2 g/L」= 10HMO 3.5 g + MOS 3.7 g（1段）；4段 10HMO 306 + MOS 420 mg/100mL<a class="src" href="#s5">S5</a></div></div>
+      <div class="row"><div class="k">乳清蛋白复合</div><div class="v">1段：α-乳清蛋白 0.23 g、骨桥蛋白 5.0 mg、磷脂 0.12 g、鞘磷脂 0.022 g、神经节苷脂 3.3 mg /100mL（MFGM 本身未单独定量，按干基看随乳清蛋白带入）<a class="src" href="#s1">S1</a></div></div>
+      <div class="row"><div class="k">双益生菌</div><div class="v">婴儿双歧杆菌 + 乳酸双歧杆菌，各 ≥1×10⁶ CFU/g（粉）；未标菌株号<a class="src" href="#s1">S1</a></div></div>
+    </div>
+    <div class="takeaway">HMO 不是「检出」，是<b>逐项写进营养表的成品标示含量</b>；7 种单独列名，3 种 GL 由 MOS 带入。<a class="src" href="#s6">S6</a></div>
+  </div>
+</section>
+
+<!-- ================= S6 国标位置 ================= -->
+<section class="screen" id="p6">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">05 · 尺子 A（参照）</div>
+    <h2>拿国标当参照：<br>哪些项在下限外</h2>
+    <table>
+      <tr><th>段</th><th>项目（每100kJ）</th><th class="c">实测</th><th class="c">GB 区间</th><th class="c">相对下限</th></tr>
+      <tr><td>1 段</td><td>维生素 D（μg）</td><td class="num bad">0.387</td><td class="c">0.48–1.20</td><td class="num bad">−19%</td></tr>
+      <tr><td>1 段</td><td>硒（μg）</td><td class="num bad">0.633</td><td class="c">0.72–2.06</td><td class="num bad">−12%</td></tr>
+      <tr><td>1 段</td><td>铜（μg）</td><td class="num bad">13.7</td><td class="c">14.3–28.7</td><td class="num bad">−4.1%</td></tr>
+      <tr><td>1 段</td><td>氯化物（mg）</td><td class="num bad">11.95</td><td class="c">12–38</td><td class="num bad">−0.4%</td></tr>
+      <tr><td>2 段</td><td>维生素 D（μg）</td><td class="num bad">0.373</td><td class="c">0.48–1.20</td><td class="num bad">−22%</td></tr>
+      <tr><td>2 段</td><td>碘（μg）</td><td class="num bad">2.80</td><td class="c">3.6–14.1</td><td class="num bad">−22%</td></tr>
+      <tr><td>3 段</td><td>维生素 A（μgRE）</td><td class="num warnc">17.93</td><td class="c">18–43</td><td class="num warnc">−0.4%</td></tr>
+      <tr><td>3 段</td><td>维生素 D（μg）</td><td class="num warnc">0.457</td><td class="c">0.48–1.20</td><td class="num warnc">−4.8%</td></tr>
+    </table>
+    <p style="font-size:25px;margin:10px 0 2px;">1 段在区间里的位置（每 100 kJ）</p>
+    <table>
+      <tr><td>脂肪 1.265 g</td><td style="width:200px"><div class="posbar"><i style="width:57%"></i></div></td><td class="num">57%</td></tr>
+      <tr><td>碳水 2.60 g</td><td><div class="posbar"><i style="width:36%"></i></div></td><td class="num">36%</td></tr>
+      <tr><td>DHA 4.57 mg</td><td><div class="posbar"><i style="width:16%"></i></div></td><td class="num">16%</td></tr>
+      <tr><td>蛋白质 0.457 g</td><td><div class="posbar"><i style="width:9%"></i></div></td><td class="num">9%</td></tr>
+      <tr><td>钙 13.0 mg</td><td><div class="posbar"><i style="width:4%"></i></div></td><td class="num">4%</td></tr>
+      <tr><td>维生素 C 3.02 mg</td><td><div class="posbar"><i style="width:4%"></i></div></td><td class="num">4%</td></tr>
+    </table>
+    <div class="takeaway warn">港版按香港《修订规例》（参照 CODEX），<b>不叫不合格</b>；国标位置低也不等于给得少——国标上限是给高 DHA 路线留的空间，不是行业投料分布。给得够不够，看下一屏的 DRIs。<a class="src" href="#s1">S1</a><a class="src" href="#s8">S8</a><a class="src" href="#s9">S9</a><a class="src" href="#s10">S10</a></div>
+  </div>
+</section>
+
+<!-- ================= S7 覆盖率 ================= -->
+<section class="screen" id="p7">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">06 · 尺子 B · DRIs 2023</div>
+    <h2>按罐身奶量，<br>每天到底够不够</h2>
+    <table>
+      <tr><th>场景</th><th class="c">奶量</th><th class="c" style="white-space:nowrap;font-size:19px;">≥参考值</th><th>低于参考值的项（% 为占 DRIs）</th></tr>
+      <tr><td class="nw">1段 0–2周</td><td class="num">594</td><td class="num bad">7/15</td><td style="font-size:20px">VD 65 · 硒 71 · DHA 77 · 铜 77 · 胆碱 79 · 蛋白 86 · 碘 87 · VA 97</td></tr>
+      <tr><td class="nw">1段 2周–3月</td><td class="num">792</td><td class="num warnc">13/15</td><td style="font-size:20px">VD 87 · 硒 95</td></tr>
+      <tr><td class="nw">1段 3–6月</td><td class="num">990</td><td class="num good">15/15</td><td style="font-size:20px">—</td></tr>
+      <tr><td class="nw">2段 4次/日</td><td class="num">668</td><td class="num bad">6/15</td><td style="font-size:20px">碘 44 · 铁 54 · 蛋白 63 · B2 66 · VD 67 · 硒 74 · 铜 76 · 胆碱 76 · 锌 77</td></tr>
+      <tr><td class="nw">2段 6次/日</td><td class="num">1002</td><td class="num warnc">11/15</td><td style="font-size:20px">碘 65 · 铁 81 · 蛋白 94 · B2 99</td></tr>
+      <tr><td class="nw">3段 1–2岁</td><td class="num">450</td><td class="num bad">1/15</td><td style="font-size:20px">仅 VC 106 到参考值；蛋白 32 · 硒 38 · 铁 41 · DHA 44 · 叶酸 45 · 锌 46 · 胆碱 48 · 碘 49 · B2 56 · 钙 59 · VD 59 · 铜 59 · VA 68 · B12 81</td></tr>
+      <tr><td class="nw">3段 3岁档</td><td class="num">450</td><td class="num bad">1/15</td><td style="font-size:20px">同上，仅蛋白 27、DHA 22 更低</td></tr>
+    </table>
+    <p class="small" style="margin-top:6px;">15 项：蛋白、钙、铁、锌、碘、硒、铜、维A、维D、维C、叶酸、胆碱、DHA、维B2、维B12。DHA 对照的是 EPA+DHA 合计的 AI（1–2 岁 100、3 岁 200 mg）。0–6 月与 7–12 月各项多为 AI（适宜摄入量），不是缺乏判定线；低于 AI 只说明低于参考值，不等于缺乏；仅铁在 7–12 月为 RNI。叶酸标签为 μg 合成叶酸，DRIs 为 μg DFE，直接相除偏保守。<a class="src" href="#s11">S11</a><a class="src" href="#s12">S12</a><a class="src" href="#s13">S13</a></p>
+    <div class="takeaway">同一罐奶粉，1 段奶量从 594 到 990 mL，≥参考值的项从 7 变 15——差的主要是奶量，不是配方。1 段铁 1049% 不用看：0–6 月的铁 AI 只有 0.3 mg，那是母乳参照，不是需求线。<a class="src" href="#s1">S1</a></div>
+    <div class="takeaway bad">3 段 450 mL 只有 1 项到参考值，不是它一家的问题：1 岁后奶退居配角，蛋白、铁、锌、硒、碘靠三餐。<a class="src" href="#s13">S13</a></div>
+  </div>
+</section>
+
+<!-- ================= P8 剂量对表 ================= -->
+<section class="screen" id="p8">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">07 · 剂量对表</div>
+    <h2 style="font-size:32px">10 种里，只有 2 个对得上临床剂量</h2>
+    <table style="font-size:22px">
+      <tr><th>每 L 冲调液</th><th class="c">HMO 总量</th><th class="c">2'-FL</th><th class="c">LNnT</th><th>备注</th></tr>
+      <tr class="hl"><td class="nw">本款 1 段</td><td class="num nw">3.52 g</td><td class="num nw">1.00 g</td><td class="num nw">0.50 g</td><td class="nw">= RCT 剂量</td></tr>
+      <tr><td class="nw">本款 2 段</td><td class="num nw">2.84 g</td><td class="num nw">0.90 g</td><td class="num nw">0.07 g</td><td class="nw">LNnT 退场</td></tr>
+      <tr><td class="nw">本款 3 段</td><td class="num nw">2.85 g</td><td class="num nw">0.66 g</td><td class="num nw">0.035 g</td><td class="nw">双项偏低</td></tr>
+      <tr><td class="nw">本款 4 段</td><td class="num nw">3.06 g</td><td class="num nw">0.66 g</td><td class="num nw">0.035 g</td><td class="nw">双项偏低</td></tr>
+      <tr><td class="nw">国行头部*</td><td class="num nw">≈2.6 g</td><td class="num nw">≈2.1 g</td><td class="num nw">≈0.53 g</td><td class="nw">近上限 2.4</td></tr>
+      <tr><td class="nw">母乳成熟乳</td><td class="num nw">8–23 g</td><td class="num nw">1.1–4.3</td><td class="num nw">0.1–0.6</td><td class="nw">协会区间</td></tr>
+    </table>
+    <p class="small" style="margin-top:6px;">单位 g/L；本款 = 每100mL×10（1段 10HMO 351.5 mg、2'-FL 0.10 g、LNnT 0.050 g）<a class="src" href="#s1">S1</a>；*国行头部按 14 g 粉/100mL 折算、第三方转载品牌资料，未逐罐核<a class="src" href="#s21">S21</a>；批准添加量 2'-FL 0.7–2.4、LNnT 0.2–0.6 g/L（即食）<a class="src" href="#s20">S20</a>；母乳区间<a class="src" href="#s19">S19</a>。</p>
+    <div class="card ok">
+      <h3>1 段的强项：踩在经典 RCT 剂量上</h3>
+      <p style="font-size:22px;">2'-FL 1.0 + LNnT 0.5 g/L，正是 Puccio 2017（JPGN，n=87/88）的试验剂量：生长达标；次要终点（支气管炎、下呼吸道感染、退热药/抗生素使用）较低，作者注明需进一步验证。只对剂量，不作功效结论。<a class="src" href="#s17">S17</a></p>
+    </div>
+    <div class="card warn">
+      <h3>「10 种」拆开看（1 段，g/L）</h3>
+      <p style="font-size:22px;">2'-FL 1.00 · 6'-GL 0.61 · LNnT 0.50 · 3-FL 0.38 · LNT 0.35 · 6'-SL 0.20 · 3'-GL 0.16 · DFL 0.13 · 3'-SL 0.11 · 4'-GL 0.075。3 种 GL 合计 0.845（24%）；DFL、3'-SL、4'-GL 均低于 0.2。<a class="src" href="#s1">S1</a></p>
+    </div>
+    <div class="takeaway bad">种数 ≠ 剂量：5HMO 5.75 g/L 的 RCT 生长/耐受无差异；2'-FL 0.2 或 1.0 g/L + GOS 生长无差异、炎症指标有变化<a class="src" href="#s18">S18</a>。国行 2'-FL 2.1 g/L 是它 2 倍，但 1.0→2.1 无头对头证据；2 段起 LNnT 0.07、3/4 段 2'-FL 0.66，双核心掉队。</div>
+  </div>
+</section>
+
+<section class="screen" id="p9">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">08 · 加减账</div>
+    <h2>3 段到 4 段：<br>不是升级，是换勺</h2>
+    <table>
+      <tr><th>每 100g</th><th class="c">3 段</th><th class="c">4 段</th><th class="c">每 100g</th><th class="c">3 段</th><th class="c">4 段</th></tr>
+      <tr><td>能量 kcal</td><td class="num">466</td><td class="num">466</td><td>叶黄素 μg</td><td class="num">185</td><td class="num">185</td></tr>
+      <tr><td>钙 mg</td><td class="num">455</td><td class="num">455</td><td>胆碱 mg</td><td class="num">127</td><td class="num">127</td></tr>
+      <tr><td>铁 mg</td><td class="num">6.3</td><td class="num">6.3</td><td>HMO g</td><td class="num">1.95</td><td class="num">2.04</td></tr>
+      <tr><td>锌 mg</td><td class="num">2.8</td><td class="num">2.8</td><td>DHA / ARA mg</td><td class="num">67 / 18</td><td class="num">64 / 17</td></tr>
+    </table>
+    <p style="font-size:22px;margin-top:12px;">按罐身喂哺表，每天喝进去</p>
+    <div class="stat3">
+      <div><div class="n">306→238</div><div class="t">能量 kcal（78%）</div></div>
+      <div><div class="n">297→235</div><div class="t">钙 mg（79%）</div></div>
+      <div><div class="n">1282→1040</div><div class="t">HMO mg（81%）</div></div>
+    </div>
+    <div class="stat3" style="margin-top:10px;">
+      <div><div class="n">43.6→33.0</div><div class="t">DHA mg（76%）</div></div>
+      <div><div class="n">4.1→3.2</div><div class="t">铁 mg（78%）</div></div>
+      <div><div class="n">44→34</div><div class="t">碘 μg（77%）</div></div>
+    </div>
+    <p class="small" style="margin-top:8px;">3段：150mL×3=450mL（勺4.4g，粉液比14.59g/100mL）；4段：170mL×2=340mL（勺5.1g，粉液比15.0g/100mL）。<a class="src" href="#s1">S1</a></p><div class="takeaway bad">每天 340 vs 450 mL（少 24%）；同口径下各项营养少 17–24%。4 段是加餐奶，不是加强版。</div>
+    <div class="card warn" style="margin-top:10px;">
+      <h3>3 段的两刀：DHA 与 ARA</h3>
+      <p>每 100g：DHA 121（2段）→ 67（3段）→ 64（4段）；ARA 122 → 18 → 17（−85%）。DHA 每 100kJ 5.98 → 3.41，−43%。3 段国标不设 DHA 下限、无 ARA≥DHA 条款，不碰这条；但作为高端线，这一刀实在。<a class="src" href="#s1">S1</a><a class="src" href="#s14">S14</a><a class="src" href="#s10">S10</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= S9 价格 ================= -->
+<section class="screen" id="p10">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">09 · 价格与每天成本</div>
+    <h2>到手价、含税价分开看</h2>
+    <table>
+      <tr><th>段（800g）</th><th class="c">页面标价</th><th class="c">到手预估</th><th class="c">进口税预估</th><th class="c">元/100g<br>到手</th><th class="c">元/100g<br>含税</th></tr>
+      <tr><td>1 段</td><td class="num">¥365</td><td class="num">¥345</td><td class="num">¥33.22</td><td class="num">43.1</td><td class="num">47.3</td></tr>
+      <tr><td>4 段</td><td class="num">¥319</td><td class="num">¥293.05</td><td class="num">¥29.03</td><td class="num">36.6</td><td class="num">40.3</td></tr>
+      <tr><td>2 段</td><td class="c" colspan="3">未拍页面；平台参考价 ¥346.5<a class="src" href="#s3">S3</a></td><td class="num">≈43.3</td><td class="c">—</td></tr>
+      <tr><td>3 段</td><td class="c" colspan="3">未拍页面；6 罐装 ¥1969.2 ≈ ¥329/罐<a class="src" href="#s4">S4</a></td><td class="num">≈41.0</td><td class="c">—</td></tr>
+    </table>
+    <table>
+      <tr><th>按罐身喂哺表喝满</th><th class="c">奶量</th><th class="c">每天</th><th class="c">30 天</th><th class="c">罐数/月</th></tr>
+      <tr><td>1 段 · 0–2 周</td><td class="num">594 mL</td><td class="num">¥34.1</td><td class="num">¥1,024</td><td class="num">3.0</td></tr>
+      <tr><td>1 段 · 2 周–3 月</td><td class="num">792 mL</td><td class="num">¥45.5</td><td class="num">¥1,366</td><td class="num">4.0</td></tr>
+      <tr class="hl"><td>1 段 · 3–6 月</td><td class="num">990 mL</td><td class="num">¥56.9</td><td class="num">¥1,707</td><td class="num">4.9</td></tr>
+      <tr><td>2 段 · 4–6 次/日</td><td class="num">668–1002</td><td class="num">≈¥38–57</td><td class="num">¥1,145–1,717</td><td class="num">3.3–4.9</td></tr>
+      <tr><td>3 段 · 3 次/日</td><td class="num">450 mL</td><td class="num">≈¥27.0</td><td class="num">¥810</td><td class="num">2.5</td></tr>
+      <tr><td>4 段 · 2 次/日</td><td class="num">340 mL</td><td class="num">¥18.7</td><td class="num">¥560</td><td class="num">1.9</td></tr>
+    </table>
+    <p class="small" style="margin-top:4px;">按到手价、不含税计；含税每天约再高 10%。价格采集 2026-12-22，随促销/汇率浮动，以页面为准。<a class="src" href="#s1">S1</a></p>
+    <div class="takeaway">溢价买的是：10HMO 逐项标量 + A2 奶源 + MFGM/骨桥蛋白 + 双益生菌。同店还有不含 A2 的普通版「启赋未来」（LUXA），别买混。</div>
+  </div>
+</section>
+
+<!-- ================= S10 结论 ================= -->
+<section class="screen" id="p11">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">10 · 结论</div>
+    <h2>买的是上半页，<br>权衡的是 3 段以后</h2>
+    <div class="card ok">
+      <h3>适合谁</h3>
+      <p>① 6 月龄以上、认「10 种 HMO 逐项标克数」、看重 2 段低乳清比趋稳 + A2 奶源的家长；② 看重配料干净（无蔗糖/香精/麦芽糊精）与港版渠道；③ 预算 ¥300+/罐。1 段只给数据，不作推荐。</p>
+    </div>
+    <div class="card bad">
+      <h3>先想清 / 不适合谁</h3>
+      <p>① 想要「3 段继续堆 DHA」或 DHA 密度：3 段 DHA 每 100kJ 仅 3.41（2 段 5.98），ARA 122→18 mg/100g；② 认国标下限以上：1 段 VD 低于国标下限 19%，2 段 VD、碘低 22%；③ 想靠 4 段「加强」：按罐身喂法，每天比 3 段少喝 24%。</p>
+    </div>
+    <div class="card">
+      <h3>分龄一句话</h3>
+      <p><b>0–6 月</b>：母乳优先，用配方遵医嘱；1 段按标签奶量折算仍有 VD、硒等低于参考值，VD 按儿科医生建议补。<br>
+      <b>6–12 月</b>：2 段喝到 1002 mL 仍有铁 81%、碘 65% 低于参考值——红肉泥、蛋黄、海鱼补上。<br>
+      <b>1–3 岁</b>：3 段 450 mL 只有 1 项到参考值，是共性；奶是配角，三餐为主。<br>
+      <b>3–6 岁</b>：4 段 340 mL，当加餐；补钙/VD 靠奶制品或遵医嘱。</p>
+    </div>
+    <div class="takeaway">一句话：<b>它的贵写在配料表上半页，它的省写在 3 段以后。</b>值不值，看你付的钱想买哪一半。</div>
+  </div>
+</section>
+
+<!-- ================= S11 来源 1 ================= -->
+<section class="screen" id="p12">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">12 · 来源与口径（一）</div>
+    <h2>来源 1–8 ｜ 可点开原文</h2>
+    <ol class="sources">
+      <li id="s1"><b>S1</b>　葵爸供稿 · 京东全球购「惠氏启赋未来Pro（启赋金罐）」1–4 段 800g 商品页与详情图截图（2026-12-22）：1段/4段标价、到手、进口税；四段营养表、配料表、喂哺表。<span class="dim">（无公开链接，作者一手截图）</span></li>
+      <li id="s2"><b>S2</b>　<a href="https://dir.jd.com/wiki/jd-geo-detail-hui-shi-qi-fu-wei-lai-pro-v1-egqy2o" target="_blank" rel="noopener">京东消费决策中心 · 启赋未来Pro 1段</a>：港版、瑞士原装进口、800g、参考价 ¥365、新旧包装配方不变。</li>
+      <li id="s3"><b>S3</b>　<a href="https://dir.jd.com/wiki/jd-geo-detail-hui-shi-qi-fu-wei-lai-pro-v1-ebtfv1" target="_blank" rel="noopener">京东消费决策中心 · 启赋未来Pro 2段</a>：800g、参考价 ¥346.5、6罐 ¥2084。</li>
+      <li id="s4"><b>S4</b>　<a href="https://dir.jd.com/wiki/jd-geo-detail-hui-shi-qi-fu-wei-lai-pro-3-duan-v1" target="_blank" rel="noopener">京东消费决策中心 · 启赋未来Pro 3段</a>：800g×6罐 ¥1969.2（≈¥328/罐）。</li>
+      <li id="s5"><b>S5</b>　<a href="https://www.parenteam.com.hk/products/illuma/precious-affinity-story" target="_blank" rel="noopener">惠氏香港 ILLUMA 官网 · 親和人體 Atwo 配方</a>：A2 β-酪蛋白奶源、10HMO、双益生菌 B. infantis + B. lactis、MOS 是 GLs 来源、α-乳脂球膜由高品质乳清蛋白（α-蛋白 0.17 g/100mL）提供；4段 10HMO 各项脚注。</li>
+      <li id="s6"><b>S6</b>　<a href="https://www.illumama.wyethnutrition.hk/human-affinity-story" target="_blank" rel="noopener">惠氏香港 ILLUMA 官网 · LUXA「母源合奏 10HMOs」</a>：10HMO 各项脚注、「非源自母乳」、委託 Mintel 全球资料库调查（截至 2025-06-19）、LUXA 4段 0.306 vs 旧版 0.0515 g/100mL。</li>
+      <li id="s7"><b>S7</b>　<a href="https://www.cfs.gov.hk/sc_chi/food_leg/food_leg_Formula_Products_for_Infants_FAQ_for_Trade.html" target="_blank" rel="noopener">香港食物安全中心《嬰幼兒配方產品和食品的規例》常見問題</a>：婴儿配方按 CODEX STAN 72-1981、较大婴儿及幼儿配方按 CODEX STAN 156-1987 的营养成分组合订定。</li>
+      <li id="s8"><b>S8</b>　<a href="https://www.cfsa.net.cn/UpLoadFiles/news/upload/2021/2021-05/db12a227-68de-4240-861f-9fadb9565e0f.pdf" target="_blank" rel="noopener">GB 10765-2021 婴儿配方食品（PDF）</a>：表1–表4 限值、能量 250–295 kJ/100mL、能量系数 17/37/17、ARA≤19.1、DHA 3.6–9.6、乳清蛋白≥60%。</li>
+          <li id="s17"><b>S17</b>　<a href="https://europepmc.org/article/MED/28107288" target="_blank" rel="noopener">Puccio G, et al. JPGN 2017;64:624-631（PMID 28107288）</a>：2'-FL 1.0 g/L + LNnT 0.5 g/L，n=87/88；生长达标；次要终点（家长报告支气管炎、下呼吸道感染、退热药/抗生素使用）较低，作者注明需进一步验证。</li>
+      <li id="s18"><b>S18</b>　<a href="https://europepmc.org/article/PMC/PMC10356565" target="_blank" rel="noopener">Donovan SM, et al. AJCN 2023（BEGIN WG4）Table 2</a>：2'-FL 0.2 或 1.0 g/L + GOS；5 HMO 5.75 g/L 4 个月 RCT 生长/耐受无差异；2'-FL 0.2/1.0 研究生长无差异、炎症指标有变化。</li>
+      <li id="s19"><b>S19</b>　<a href="https://www.cnhfa.org.cn/kpfx/kepushipin/show/9561.html" target="_blank" rel="noopener">中国营养保健食品协会科普 · 母乳低聚糖介绍</a>：HMO 分类列 3'-GL；中国母乳 HMO 总量约 8–23 g/L。</li>
+      <li id="s20"><b>S20</b>　<a href="https://zwfw.nhc.gov.cn/kzx/tzgg/sptjjxpzsp_224/202310/t20231018_2618.html" target="_blank" rel="noopener">国家卫健委 2023 年第 8 号公告解读</a>｜<a href="https://www.bjnews.com.cn/detail/1696836971169496.html" target="_blank" rel="noopener">新京报</a>：2'-FL 使用量 0.7–2.4 g/L、LNnT 0.2–0.6 g/L（即食，食品营养强化剂）。</li>
+      <li id="s21"><b>S21</b>　<a href="https://china.qianlong.com/2026/1030/8745290.shtml" target="_blank" rel="noopener">千龙网 2026-10-30（转载品牌公开资料）</a>：国行头部标示 1 段珍护源初 HMO 总量 1875 mg/100g、2'-FL 1500、LNnT 375；珍护铂萃 935/195 —— 🟠 第三方转载、未逐罐核，折算 14 g粉/100mL，仅作量级对照。</li>
+</ol>
+  </div>
+</section>
+
+<!-- ================= S12 来源 2 + 免责 ================= -->
+<section class="screen" id="p13">
+  <div class="inner">
+    <div class="accent"></div>
+    <div class="kicker">13 · 来源与口径（二）</div>
+    <ol class="sources">
+      <li id="s9"><b>S9</b>　<a href="https://www.cfsa.net.cn:8899/site2/UpLoadFiles/news/upload/2021/2021-05/23ca281e-2e39-4f65-bc84-c0ddc834b63f.pdf" target="_blank" rel="noopener">GB 10766-2021 较大婴儿配方食品（PDF）</a>：表1–表4、能量 250–314 kJ/100mL、ARA≥DHA 条款、乳清蛋白≥40%。</li>
+      <li id="s10"><b>S10</b>　<a href="https://sppt.cfsa.net.cn:8086/staticPages/86CAFEA1-F57C-456F-89E1-21BFA0AC7A7C.html" target="_blank" rel="noopener">GB 10767-2021 标准页</a>｜<a href="https://www.cirs-group.com/Uploads/file/20210401/1617257471_58467.pdf" target="_blank" rel="noopener">全文 PDF</a>：能量 250–334 kJ/100mL；DHA 仅设上限 9.6；无 ARA≥DHA 条款。</li>
+      <li id="s11"><b>S11</b>　<a href="https://www.cnsoc.org/www/@f3d3caab-e3eb-46a0-bf52-39a603ed907f.jpg" target="_blank" rel="noopener">DRIs 2023 表1（0–6 月 / 7–12 月）</a>：蛋白 9 / 17 g、钙 200 / 350、铁 0.3 / 10、锌 1.5 / 3.2、碘 85 / 115、DHA 100 mg 等。</li>
+      <li id="s12"><b>S12</b>　<a href="https://www.cnsoc.org/www/@424c9c6b-a082-404a-b660-c5b3087f167e.jpg" target="_blank" rel="noopener">DRIs 2023 表2（7–12 月）</a>：维A 350、维D 10、维C 40、叶酸 100、胆碱 140、硒 20、B2 0.6。</li>
+      <li id="s13"><b>S13</b>　<a href="https://www.cnsoc.org/www/@80df2091-d3e8-4ec6-bda2-8cb154e577d0.jpg" target="_blank" rel="noopener">DRIs 2023 表3（1–3 岁，分岁）</a>：蛋白 25/30、钙 500、铁 10、锌 4.0、碘 90、硒 25、维A 340、维D 10、叶酸 160、胆碱 170、DHA 100/200、B12 1.0。</li>
+      <li id="s14"><b>S14</b>　<a href="https://www.nestle.com.hk/zh/brands/baby/illuma-atwo-s3" target="_blank" rel="noopener">雀巢香港 · ILLUMA 親和人體 Atwo 第三階段营养表</a>：3 段上段：能量 68 kcal/466、蛋白 1.8/12.5、脂肪 3.2/22.1、碳水 7.9/54.2、DHA 9.7/67、AA 2.6/18；与 S1 补拍的 3 段营养表上段逐项一致（2026-12-23 对照；该站有间歇性维护）。</li>
+      <li id="s15"><b>S15</b>　<a href="https://www.fehd.gov.hk/tc_chi/news/details/20260106_12095.html" target="_blank" rel="noopener">香港食环署 2026-01-06 公报</a> 及 <a href="https://www.cfs.gov.hk/english/press/files/20260106_1.pdf" target="_blank" rel="noopener">21 批次名单 PDF</a>：NAN 6 + 惠氏 15（S-26 ULTIMA、ILLUMA HA/ORG/LUXA/ATWO），名单无 ULTIMATE。</li>
+      
+    </ol>
+      <li id="s16"><b>S16</b>　<a href="https://m.99.com.cn/a/2953934" target="_blank" rel="noopener">启赋公开产品说明（媒体转载稿，2026）</a>：启赋蕴初 = 国行渠道 HMO 产品，2HMO 上罐；启赋未来Pro = 跨境渠道 HMO 产品，添加 10 种 HMO。</li>
+    </ol>
+    <div class="card" style="margin-top:8px;">
+      <h3>口径</h3>
+      <p style="font-size:21px;">① 数值均为标签/官网标示值，非实验室检测，批次间有浮动；② 每 100kJ 用各段标签能量（284.5/267.8/284.5/292.9 kJ/100mL）；③ 覆盖率 = 每100mL × 罐身喂哺表奶量 ÷ DRIs 2023，叶酸为 μg 对 μg DFE，偏保守；④ 国标位置%=（实测−下限）÷（上限−下限），单边限值不计算；⑤ 3 段上段为 S1 补拍（2026-12-23），与 S14 官网表逐项一致；⑥ 4 段不在 GB 范围、DRIs 表3 止于 3 岁，故 4 段不做覆盖率；⑦ 港版不适用 GB，国标仅作参照系；⑧ 剂量对照只对临床常用量与标示量，不作功效结论（S17/S18）；国行数值为第三方转载品牌资料折算（S21），仅量级参考。</p>
+    </div>
+    <p class="foot" style="font-size:24px;color:#e8edf2;font-weight:700;"><b>母乳是婴儿最理想的食物。</b>本页为公开标签与官方数据的核对，作者非执业医师/营养师，不构成医疗建议或喂养建议；0–6 月龄喂养方式请遵医嘱。产品信息以罐身与官方页面为准。</p>
+  </div>
+</section>
+
+</body>
+</html>
